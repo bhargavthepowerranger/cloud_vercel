@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <style>
+    /* General Styles */
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* Header Styles */
+    header {
+      background-color: #007BFF;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    /* Navigation Styles */
+    nav {
+      background-color: #343A40;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      font-size: 1.1em;
+      text-transform: uppercase;
+      transition: background-color 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #495057;
+    }
+
+    nav a.active {
+      background-color: #007BFF;
+    }
+
+    /* Main Content Styles */
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    main h2 {
+      font-size: 2em;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    main p {
+      line-height: 1.6;
+      font-size: 1.1em;
+      color: #555;
+    }
+
+    /* Footer Styles */
+    footer {
+      background-color: #343A40;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+      box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        padding: 10px 0;
+      }
+
+      main {
+        padding: 15px;
+      }
+
+      header h1 {
+        font-size: 2em;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> Welcome </h1>
+  </header>
+
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Welcome to Our Website</h2>
+    <p>
+      This is a modern UI design with a clean and simple layout. It uses smooth transitions, a responsive
+      navigation bar, and a subtle shadow effect to give a professional look. The design adapts to both large
+      and small screens, providing an excellent user experience on mobile devices.
+    </p>
+    <p>
+      Feel free to modify and customize this template for your own projects. The goal is to provide a
+      great starting point with a solid layout and responsive design.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Modern UI Design. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
